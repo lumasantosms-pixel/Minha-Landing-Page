@@ -1,0 +1,228 @@
+/*ESTILO GERAL*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(8, 8, 8);
+    height: 100vh;
+}
+
+/*CABECALHO*/
+
+.cabecalho{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+header{
+    padding: 40px 4%;
+}
+
+header > .cabecalho{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+header a {
+    color: #5c5c5c;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+
+header a:hover{
+    color: #fff;
+    transform: scale(1.05);
+}
+
+header nav ul{
+    list-style-type: none;
+    
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 80px 40px;
+}
+
+
+
+.cabecalho .minhafoto img{
+    width: 250px;
+    height: 350px;
+    display: block;
+    border-radius: 50%;
+}
+
+.infoprincipal h1{
+    color: rgb(235, 235, 243);
+    margin-top: 20px;
+    
+}
+
+.infoprincipal p{
+    color: #fff;
+    text-align: center;
+    margin: 15px 0 15px;
+}
+
+/*SECTION SOBRE*/
+section.sobremim{
+    padding: 40px 4%;
+
+}
+
+section.sobremim .flex{
+    align-items: center;
+    justify-content: center;
+}
+
+.sobremim .sobre h2{
+    color: #fff;
+    font-size: 30px;
+    line-height: 60px;
+}
+.sobremim .sobre p{
+    color: #fff;
+    margin: 20px 0;
+}
+
+/*SECTION HABILIDADES*/
+section.habilidades {
+    padding: 40px 4%;
+   
+}
+
+section.habilidades h2{
+    color: #fff;
+    margin: 15px 0;
+}
+
+section.habilidades ul {
+     list-style-type: none;
+
+}
+
+.habilidades ul li{
+    color: #fff;
+    padding: 20px 40px;
+    
+    
+}
+
+.habilidades li{
+    align-items: center;
+    border: 2px solid #fff;
+    border-radius: 20px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+/*SECTION PROJETOS*/
+section.projetos {
+    padding: 40px 4%;
+}
+
+section.projetos {
+    align-items: center;
+    justify-content: center;
+}
+.projetos .titulo-projetos{
+    text-align: center;
+}
+.projetos .projetos1e2 h2{
+    color: #fff;
+    font-size: 30px;
+    line-height: 60px;
+}
+.projetos1e2  p{
+    color: #fff;
+    margin: 20px 0;
+}
+
+/*ASIDE*/
+.extras .infoextras {
+    padding: 40px 4%;
+}
+
+.infoextras h2{
+    color: #fff;
+}
+.infoextras p{
+    margin: 20px 0;
+
+}
+
+.infoextras a{
+   text-decoration: none;
+   color: #5c5c5c;
+   transition: .2s;
+
+}
+
+.infoextras a:hover{
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/*FOOTER*/
+.rodape{
+    padding: 10px 2%;
+    box-shadow: 0 0 40px #ffffff1d;
+
+   
+}
+
+.rodape .flex{
+   justify-content: center;
+}
+.rodape .email{
+    padding: 20px 0;
+}
+
+.rodape p{
+    color: #fff;
+    text-align: center;
+    margin: 10px 10px;
+    
+}
+/*RESPONSIVIDADE*/
+@media screen and (max-width:768px){
+    .flex{
+        flex-direction: column;
+        text-align: center;
+    }
+    .minhafoto{
+        margin: 10px 0 0 ;
+    }
+
+    .infoprincipal h1 {
+        text-align: center;
+    }
+    header nav ul li{
+    display: block;
+    padding: 10px 80px;
+    text-align: center;
+    border: 2px solid #fff;
+    border-radius: 20px;
+    margin-top: 30px;
+
+    }
+
+    .projetos1e2{
+        text-align: center;
+    }
+
+    aside .infoextras{
+        text-align: center;
+    }
+   
+}
